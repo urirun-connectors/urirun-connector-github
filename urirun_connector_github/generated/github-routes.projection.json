@@ -1,0 +1,218 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/account/query/twin",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/account/query/twin"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/auth/command/import-to-vault",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/auth/command/import-to-vault"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/auth/query/status",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/auth/query/status"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/doctor/query/report",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/issue/command/assign",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/issue/command/assign"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/issue/command/create",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/issue/command/create"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/issue/query/list",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/issue/query/list"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/package/command/install",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/package/command/install"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/repo/collaborator/command/invite",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/repo/collaborator/command/invite"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/repo/command/clone",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/repo/command/clone"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/repo/command/create",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/repo/command/create"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/repo/command/pull",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/repo/command/pull"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/repo/query/bindings",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/repo/query/bindings"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/repo/query/list",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/repo/query/list"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "write"
+      ],
+      "id": "github://host/validator/initial-ref/command/dispatch",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/validator/initial-ref/command/dispatch"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/validator/initial-ref/query/receipt",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/validator/initial-ref/query/receipt"
+    },
+    {
+      "content_sha256": "sha256:3b068f863d1bcc1a85582cc95e22c429fe579d063cbf8df887482fd3e5d38c89",
+      "effects": [
+        "read"
+      ],
+      "id": "github://host/validator/initial-ref/query/run",
+      "scheme": "github",
+      "source_id": "GITHUB_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_github/connector.manifest.json",
+      "uri": "github://host/validator/initial-ref/query/run"
+    }
+  ],
+  "entry_count": 17,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "GITHUB_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_github/connector.registry.policy",
+  "spec_sha256": "sha256:69fa67e9b73f499145e62ea129e114d21e25bae682edc8187db41bdeffe93468",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
