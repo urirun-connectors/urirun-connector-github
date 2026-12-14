@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:11788e215fb4f1c79670b6f8f2c1b1b5e539feefeb725bd3809f7463977dcb7f",
+  "entryCount": 17,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:332e589e3e8b3ec153aaec8299f33e8772fd57104acb3ae337242539cf91e223",
+      "format": "toon@1",
+      "path": "urirun_connector_github/generated/github-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "GITHUB_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:022ab6c94d255ebbeca7135bd4a57dd43e44a9bc6d51d8ac8d0268a10c1c2cdc",
+  "source": "urirun_connector_github/connector.registry.policy",
+  "specSha256": "sha256:69fa67e9b73f499145e62ea129e114d21e25bae682edc8187db41bdeffe93468",
+  "target": "urirun_connector_github/generated/github-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
